@@ -1,0 +1,57 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+nav{
+   margin-top: 20px;
+   
+}
+nav ul{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+nav ul li{
+    list-style: none;
+    cursor: pointer;
+
+}
+nav ul li:nth-last-child(3){
+    border: 2px solid black;
+    padding: 2px 20px;
+    font-size: 20px;
+    border-radius: 10px;
+
+   
+}
+nav ul li:nth-last-child(3):hover{
+    background-color: green;
+    list-style: none;
+}
+nav ul li:nth-child(7){
+    padding:10px;
+    margin-left: -37px;
+}
+nav ul li .downlaod{
+    margin: 2px 23px;
+
+}
+nav .logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: -39px;
+}
+nav .language{
+    margin-left: 10px;
+    font-size: 16px;
+    
+    align-items: center;
+}
+.righ{
+    display: flex;
+}
+
+
+    
